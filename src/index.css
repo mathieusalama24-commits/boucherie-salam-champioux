@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500..900;1,500..900&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+:root {
+  --radius: 0.85rem;
+
+  --background: #141110;
+  --foreground: #F4EEE4;
+
+  --card: #1D1917;
+  --card-foreground: #F4EEE4;
+
+  --primary: #8C1D18;
+  --primary-foreground: #F4EEE4;
+
+  --secondary: #241D19;
+  --secondary-foreground: #F4EEE4;
+
+  --accent: #B8935A;
+  --accent-foreground: #141110;
+
+  --muted: #221C19;
+  --muted-foreground: #B8ADA0;
+
+  --border: #332A24;
+  --input: #332A24;
+  --ring: #A32A22;
+
+  --destructive: #B3401F;
+  --destructive-foreground: #FFFFFF;
+
+  --popover: #1D1917;
+  --popover-foreground: #F4EEE4;
+
+  /* Extensions propres à ce site (au-delà des tokens shadcn standard) */
+  --blood-red: #8C1D18;
+  --blood-red-bright: #A32A22;
+  --gold: #B8935A;
+  --ivory: #F4EEE4;
+  --charcoal: #1D1917;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-blood-red: var(--blood-red);
+  --color-blood-red-bright: var(--blood-red-bright);
+  --color-gold: var(--gold);
+  --color-ivory: var(--ivory);
+  --color-charcoal: var(--charcoal);
+
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 3px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+  --radius-2xl: calc(var(--radius) * 1.8);
+
+  --font-display: 'Playfair Display', 'Manrope', serif;
+  --font-sans: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply font-sans bg-background text-foreground;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+    font-weight: 700;
+  }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boucherie Salam Champioux — Boucherie halal à Argenteuil</title>
+    <meta
+      name="description"
+      content="Boucherie Salam Champioux, boucherie halal à Argenteuil. Viande de qualité, préparation maison, Label Rouge, Bio, viande française et belge. Ouvert 7j/7 de 8h à 20h."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ButcherShop",
+        "name": "Boucherie Salam Champioux",
+        "foundingDate": "2013",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "198 Boulevard du Général Delambre",
+          "postalCode": "95100",
+          "addressLocality": "Argenteuil",
+          "addressCountry": "FR"
+        },
+        "areaServed": ["Argenteuil", "Val d'Oise"],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+            "opens": "08:00",
+            "closes": "20:00"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!--
+      Formulaire statique invisible, requis pour que Netlify détecte le
+      formulaire "contact" au build (le formulaire réel, rendu par React,
+      poste vers "/" en JS — voir Contact.tsx).
+    -->
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="nom" />
+      <input type="email" name="email" />
+      <input type="tel" name="telephone" />
+      <textarea name="message"></textarea>
+      <input type="text" name="bot-field" />
+    </form>
+  </body>
+</html>
